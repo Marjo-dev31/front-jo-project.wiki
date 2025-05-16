@@ -5,5 +5,4 @@ This is the official documentation for our website "Billeterie officielle des Je
 In this documentation, you would find : 
 
 * user manual
-* architectural documentation
-* deployement documentation
+* importante information (seurity, infrastructure, evolution ...)
