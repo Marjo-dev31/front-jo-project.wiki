@@ -22,6 +22,12 @@ There are 2 guards exist to allows you to access personal account and back-offic
 * Password use a pattern with the CNIL recommendation
 * Implementation of separation of duties and rights with guards and interceptors.
 
+# Deploiement
+
+I use Amazon Web Service and S3 (Simple Storage Service) bucket. Before to create a bucket, you need to build your Angular application (ng build). Then I create a bucket and upload dist folder. I enable static web site hosting and add a bucket policy.
+Now I create a Cloud Front connected with the S3 bucket to make secure connection with HTTPS protocol.
+See official documentation to create a S3 bucket: https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html
+
 # Futur developments :
 
 * Implementation of lazyloading,
