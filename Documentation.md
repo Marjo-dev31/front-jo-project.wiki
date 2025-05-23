@@ -27,6 +27,8 @@ There are 2 guards exist to allows you to access personal account and back-offic
 * I use Amazon Web Service and S3 (Simple Storage Service) bucket. Before to create a bucket, you need to build your Angular application (ng build). Then I create a bucket and upload dist folder. I enable static web site hosting and add a bucket policy.
 * Now I create a Cloud Front connected with the S3 bucket to make secure connection with HTTPS protocol.
 
+![Capture d’écran 2025-05-23 à 16 33 33](https://github.com/user-attachments/assets/04fa0443-4aa2-4a8f-8636-1c7bba08a448)
+
 * See official documentation to create a S3 bucket: https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html
 
 # Futur developments
