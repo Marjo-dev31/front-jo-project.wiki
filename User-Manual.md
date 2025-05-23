@@ -7,7 +7,7 @@ It allows you to see the offers and the sporting events or buy tickets to attend
 
 There are 2 parts: 
 * front-office (for all visitors)
-* back-office (for administrator)
+* back-office (for administrator) **To find out the admin email and password, see the copy of the corrected filing or contact to marjory.bravo.dev@gmail.com**
 
 ### Front-office:
 This part allow you to see information and buy tickets.
@@ -32,6 +32,7 @@ With button 'Valider':
 
 ### Back-office: 
 This part is only access after connection with admin role. The connection is authorized for 3 hours.
+**To find out the admin email and password, see the copy of the corrected filing**
 
 The menu is different with a new button 'Dashboard' and the button 'Déconnexion' replace 'Connexion'
 
